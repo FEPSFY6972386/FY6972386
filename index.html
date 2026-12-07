@@ -201,10 +201,10 @@ button.addEventListener("click", changeColor);
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("FEPSFY6972386");
-    const AnalysisCount = displayWordCount("FY6972386");
+    const IntroductionCount = displayWordCount("Introduction");
+    const HistoryCount = displayWordCount("History");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + HistoryCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
